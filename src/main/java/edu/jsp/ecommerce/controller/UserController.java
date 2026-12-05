@@ -19,7 +19,10 @@ import edu.jsp.ecommerce.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://essence-ecommerce-frontend.vercel.app"
+	})
 @RestController
 @RequestMapping("api/user")
 @RequiredArgsConstructor

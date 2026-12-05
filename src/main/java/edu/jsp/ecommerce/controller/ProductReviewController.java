@@ -26,7 +26,10 @@ import lombok.RequiredArgsConstructor;
 @RestController
 @RequestMapping("/api")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://essence-ecommerce-frontend.vercel.app"
+	})
 public class ProductReviewController {
 
     private final ProductReviewService productReviewService;

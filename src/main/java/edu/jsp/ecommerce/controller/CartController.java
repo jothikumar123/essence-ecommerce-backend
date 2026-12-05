@@ -18,7 +18,10 @@ import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequestMapping("/api/cart")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://essence-ecommerce-frontend.vercel.app"
+	})
 @RequiredArgsConstructor
 public class CartController {
 
